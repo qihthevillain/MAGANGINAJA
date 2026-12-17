@@ -1,0 +1,5 @@
+[11-Nov-2026 23:41:01 Asia/Jakarta] Installer: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[11-Nov-2026 23:41:43 Asia/Jakarta] Installer: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[12-Nov-2026 00:35:33 Asia/Jakarta] [2026-11-12T00:35:33+07:00] PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it @ C:\xampp\htdocs\magangin-aja\app\Core\Database.php:20
+[12-Nov-2026 00:35:40 Asia/Jakarta] [2026-11-12T00:35:40+07:00] PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it @ C:\xampp\htdocs\magangin-aja\app\Core\Database.php:20
+[12-Nov-2026 00:35:49 Asia/Jakarta] [2026-11-12T00:35:49+07:00] PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it @ C:\xampp\htdocs\magangin-aja\app\Core\Database.php:20
